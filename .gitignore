@@ -1,0 +1,22 @@
+# Original mod archive (binary, large)
+*.7z
+
+# Extracted original mod files (reference only)
+extracted/
+
+# Old build tree (pre-restructure, fully replaced by src/ + dist/)
+build/
+output/
+
+# C++ build directories, vcpkg, and CommonLibSSE submodule
+src/plugin/build/
+src/plugin/extern/
+vcpkg/
+
+# Dist output (produced by Docker/CI or local build)
+dist/
+
+# papyrus-compiler's persistent cache dir (created in CWD when run locally
+# without -nocache; the Docker build always forces -nocache and never creates
+# this on disk outside the container)
+.papyrus/
